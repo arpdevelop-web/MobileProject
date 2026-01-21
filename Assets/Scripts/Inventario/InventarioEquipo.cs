@@ -4,6 +4,8 @@ using UnityEngine.UI;
 
 public class InventarioEquipo : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IDropHandler
 {
+
+    // test
     public RawImage rawImage;
     public RectTransform areaInventario;
     public Inventario inventario;
@@ -36,7 +38,7 @@ public class InventarioEquipo : MonoBehaviour, IBeginDragHandler, IDragHandler, 
     {
         canvasGroup.blocksRaycasts = true;
 
-        // Si no hubo drop exitoso y se soltó fuera del área del inventario
+        // Si no hubo drop exitoso y se soltï¿½ fuera del ï¿½rea del inventario
         if (!dropExitoso && !RectTransformUtility.RectangleContainsScreenPoint(areaInventario, Input.mousePosition))
         {
             Debug.Log("Soltar fuera del inventario");
@@ -97,7 +99,7 @@ public class InventarioEquipo : MonoBehaviour, IBeginDragHandler, IDragHandler, 
             }
             else
             {
-                Debug.LogWarning("Índices fuera de rango o inventarios no asignados.");
+                Debug.LogWarning("ï¿½ndices fuera de rango o inventarios no asignados.");
             }
         }
     }
